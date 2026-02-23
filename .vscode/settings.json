@@ -1,0 +1,4 @@
+{
+    "javascript.suggest.classMemberSnippets.enabled": true,
+    "typescript.suggest.objectLiteralMethodSnippets.enabled": false
+}

@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+}
+
+#maosh {
+  font-weight: bold;
+}
+
+#jamiXarajat,
+#qoldiq {
+  font-weight: bold;
+}
+
+input[type="number"], input[type="text"] {
+  font-size: 16px;
+  padding: 6px;
+  margin: 4px 0;
+  width: 100%; /* телефонда экранга мослаш */
+  box-sizing: border-box; /* padding билан катталашмаслиги учун */
+  background-color: #fff;
+}
+
+button {
+  font-size: 16px;
+  padding: 8px 12px;
+  margin: 6px 2px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 4px 0;
+  display: flex;
+  justify-content: space-between; /* харажат ва ❌ Delete узоқ эмас, бир қаторда */
+  align-items: center;
+}
+
+#qushish {
+  background-color: #d4edda; /* яшил */
+  color: #0e0e0e;
+  border: 1px solid #c3e6cb;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#qushish:hover {
+  background-color: #c3b7f3; /* hover пайтида ўзгартириш */
+}
+
+#resetBtn {
+  background-color: #f8d7da; /* қизил */
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#resetBtn:hover {
+  background-color: #f5c6cb; /* hover пайтида озроқ кўринишни ўзгартириш */
+}
+
+footer, p:last-child {
+  font-size: 13px;
+  opacity: 0.7;
+}

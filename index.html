@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Менинг Бюджетим</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#d4edda">
+</head>
+<body>
+
+<p>Ойлик
+  <input type="text" id="maosh" placeholder="Маошингизни ёзинг">
+</p>
+
+<p>Харажат:
+  <input type="text" id="chiqim" placeholder="сумма">
+  <input type="text" id="narsa" placeholder="маҳсулот">
+</p>
+
+<button id="qushish">Қўшиш</button>
+
+<p>Жами харажат: <span id="jamiXarajat">0</span></p>
+<p>Қолди: <span id="qoldiq">0</span> </p>
+
+<ul id="ruyxat"></ul>
+
+<!-- for docx -->
+<script src="docx.min.js" defer></script>
+<script src="FileSaver.min.js" defer></script>
+
+<!-- JS file -->
+<script src="js.js" defer></script>
+
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js')
+  .then(() => console.log('Service Worker registered'))
+  .catch(err => console.log('Service Worker registration failed:', err));
+}
+</script>
+</body>
+</html>
+
+
